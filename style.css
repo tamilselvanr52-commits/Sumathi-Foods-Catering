@@ -1035,7 +1035,7 @@ button[type="submit"]:hover {
 .sf-privacy-section {
     padding-top: 60px;
     padding-bottom: 60px;
-    
+    justify-content: center;
 }
 
 .sf-privacy-container {
@@ -1046,7 +1046,7 @@ button[type="submit"]:hover {
 /* Intro section */
 
 .sf-privacy-intro {
-    max-width: auto;
+    max-width: 750px;
     margin: 20px auto 0;
     text-align: center;
     font-size: 15px;
