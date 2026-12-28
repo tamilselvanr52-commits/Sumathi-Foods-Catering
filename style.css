@@ -1009,6 +1009,7 @@ button[type="submit"]:hover {
     font-weight: 500;
     text-decoration: none;
     transition: color 0.3s ease;
+    font-family: sans-serif;
 }
 
 .footer-privacy a:hover {
