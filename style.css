@@ -997,14 +997,14 @@ button[type="submit"]:hover {
 .footer-privacy {
     width: 100%;
     text-align: center;
-    margin-top: 8px;
+    margin-top: 12px;
     padding: 8px 0;
     clear: both;
 }
 
 .footer-privacy a {
     display: inline-block;
-    color: #555;
+    color: rgb(0,0,255);
     font-size: 14px;
     font-weight: 500;
     text-decoration: none;
@@ -1012,7 +1012,7 @@ button[type="submit"]:hover {
 }
 
 .footer-privacy a:hover {
-    color: rgb(0,0,255);
+    color: rgb(0,255,0);
     text-decoration: bold;
 }
 
