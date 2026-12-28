@@ -1012,8 +1012,8 @@ button[type="submit"]:hover {
 }
 
 .footer-privacy a:hover {
-    color: #0033cc;
-    text-decoration: underline;
+    color: rgb(0,0,255);
+    text-decoration: bold;
 }
 
 /* MOBILE RESPONSIVE */
