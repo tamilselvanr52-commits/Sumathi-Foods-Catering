@@ -1037,8 +1037,7 @@ button[type="submit"]:hover {
     padding-bottom: 60px;
    
 }
-.sf-privacy-container .section-title
-.sf-privacy-container .section-label {
+.sf-privacy-container .section-title .section-label {
   text-align: center;
   justify-content: center;
 }
