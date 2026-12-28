@@ -140,3 +140,27 @@ scrollTopBtn.addEventListener('click', () => {
     behavior: 'smooth'
   });
 });
+
+
+// PRIVACY POLICY FOOTER LINK
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const footer = document.querySelector(".footer");
+
+    if (footer && !document.querySelector(".footer-privacy")) {
+
+        const privacyLink = document.createElement("div");
+
+        privacyLink.className = "footer-privacy";
+
+        privacyLink.innerHTML = `
+            <a href="privacy-policy.html">
+                Privacy Policy
+            </a>
+        `;
+
+        footer.appendChild(privacyLink);
+    }
+
+});
