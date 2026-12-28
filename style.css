@@ -1147,7 +1147,9 @@ button[type="submit"]:hover {
     color: rgb(0,0,255);
     text-decoration: bold;
 }
-
+.sf-privacy-contact a:hover {
+    color: rgb(0,0,255);
+    text-decoration: bold;
 /* Tablet and mobile */
 
 @media screen and (max-width: 768px) {
