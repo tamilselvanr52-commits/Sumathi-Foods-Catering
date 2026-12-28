@@ -1035,6 +1035,7 @@ button[type="submit"]:hover {
 .sf-privacy-section {
     padding-top: 60px;
     padding-bottom: 60px;
+    justify-content: center;
 }
 
 .sf-privacy-container {
@@ -1134,7 +1135,8 @@ button[type="submit"]:hover {
 }
 
 .sf-privacy-content a:hover {
-    text-decoration: underline;
+    color: rgb(0,0,255);
+    text-decoration: bold;
 }
 
 /* Tablet and mobile */
