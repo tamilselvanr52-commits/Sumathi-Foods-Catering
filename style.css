@@ -1037,10 +1037,15 @@ button[type="submit"]:hover {
     padding-bottom: 60px;
    
 }
-.sf-privacy-container .section-title .section-label {
+.sf-privacy-container .section-title {
   text-align: center;
   justify-content: center;
 }
+
+.sf-privacy-container .section-label
+{
+  text-align: center;
+  justify-content: center;
 }
 .sf-privacy-container {
     max-width: 1000px;
