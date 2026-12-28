@@ -1028,3 +1028,168 @@ button[type="submit"]:hover {
     }
 }
 
+/* ==========================================
+   SUMATHI FOODS - PRIVACY POLICY MAIN CONTENT
+========================================== */
+
+.sf-privacy-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.sf-privacy-container {
+    max-width: 1000px;
+}
+
+/* Intro section */
+
+.sf-privacy-intro {
+    max-width: 750px;
+    margin: 20px auto 0;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Main content card */
+
+.sf-privacy-content {
+    width: 100%;
+    margin-top: 35px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    color: #444;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Updated date */
+
+.sf-privacy-date {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Paragraphs */
+
+.sf-privacy-content p {
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #555;
+}
+
+/* Section headings */
+
+.sf-privacy-content h2 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #0033cc;
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+/* Lists */
+
+.sf-privacy-content ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.sf-privacy-content li {
+    padding-left: 5px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Contact details */
+
+.sf-privacy-contact {
+    margin-top: 20px;
+    padding: 22px;
+    background: #f5f7ff;
+    border-left: 4px solid #0033cc;
+    border-radius: 8px;
+}
+
+.sf-privacy-contact p {
+    margin-bottom: 8px;
+}
+
+.sf-privacy-contact p:last-child {
+    margin-bottom: 0;
+}
+
+.sf-privacy-content a {
+    color: #0033cc;
+    text-decoration: none;
+}
+
+.sf-privacy-content a:hover {
+    text-decoration: underline;
+}
+
+/* Tablet and mobile */
+
+@media screen and (max-width: 768px) {
+
+    .sf-privacy-section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .sf-privacy-container {
+        width: 100%;
+    }
+
+    .sf-privacy-content {
+        margin-top: 25px;
+        padding: 25px 20px;
+        border-radius: 12px;
+    }
+
+    .sf-privacy-intro {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    .sf-privacy-content h2 {
+        font-size: 17px;
+        margin-top: 24px;
+    }
+
+    .sf-privacy-content p,
+    .sf-privacy-content li {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .sf-privacy-content ul {
+        padding-left: 20px;
+    }
+
+    .sf-privacy-contact {
+        padding: 16px;
+    }
+}
+
+/* Small mobile screens */
+
+@media screen and (max-width: 380px) {
+
+    .sf-privacy-content {
+        padding: 20px 15px;
+    }
+
+    .sf-privacy-content h2 {
+        font-size: 16px;
+    }
+}
