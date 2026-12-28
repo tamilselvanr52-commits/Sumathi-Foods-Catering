@@ -1035,10 +1035,11 @@ button[type="submit"]:hover {
 .sf-privacy-section {
     padding-top: 60px;
     padding-bottom: 60px;
-    justify-content: center;
+    
 }
 
 .sf-privacy-container {
+    justify-content: center;
     max-width: 1000px;
 }
 
