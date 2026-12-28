@@ -1046,7 +1046,7 @@ button[type="submit"]:hover {
 /* Intro section */
 
 .sf-privacy-intro {
-    max-width: 750px;
+    max-width: auto;
     margin: 20px auto 0;
     text-align: center;
     font-size: 15px;
